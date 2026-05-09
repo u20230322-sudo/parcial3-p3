@@ -1,0 +1,68 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333;
+}
+
+h1, h2, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+}
+
+.navbar-brand { font-size: 1.5rem; letter-spacing: 1px; }
+
+.hero-section {
+    height: 70vh; /* Ajusta la altura a tu gusto */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    /* Cambia la URL por la de tu foto favorita */
+    background: linear-gradient(rgba(248, 245, 240, 0.85), rgba(248, 245, 240, 0.85)), 
+                url('mujer.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Esto le da un efecto sutil de movimiento al hacer scroll */
+    border-bottom: 1px solid #eee;
+}
+
+.section-title {
+    font-weight: 700;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+/* Tarjetas Estilo Premium */
+.card-img-top {
+    height: 250px;
+    object-fit: cover; /* Ajusta la imagen sin deformar */
+}
+
+.card {
+    border-radius: 0;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Botón Personalizado */
+.btn-custom {
+    background-color: #1a1a1a;
+    color: #fff;
+    border-radius: 0;
+    padding: 10px 25px;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.btn-custom:hover {
+    background-color: #444;
+    color: #fff;
+}
+
+/* Inputs de Formulario */
+.form-control:focus {
+    border-color: #1a1a1a;
+    box-shadow: none;
+}
